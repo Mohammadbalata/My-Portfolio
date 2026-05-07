@@ -34,4 +34,4 @@ export const site = {
 } as const;
 
 export type SiteConfig = typeof site;
-// claude --resume 7868046b-b1ee-47f0-a236-a4ab648ec4b7
+// 

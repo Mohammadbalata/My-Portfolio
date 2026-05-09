@@ -21,7 +21,7 @@ export async function POST(req: Request) {
   }
 
   try {
-    const id = insertSubmission(parsed.data);
+    const id = await insertSubmission(parsed.data);
     return NextResponse.json({ ok: true, id });
   } catch (err) {
     console.error("Contact insert failed", err);

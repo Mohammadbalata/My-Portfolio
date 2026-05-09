@@ -15,16 +15,16 @@ function parseId(formData: FormData): number {
 }
 
 export async function markReadAction(formData: FormData) {
-  dbMarkRead(parseId(formData));
+  await dbMarkRead(parseId(formData));
   revalidatePath("/admin");
 }
 
 export async function markUnreadAction(formData: FormData) {
-  dbMarkUnread(parseId(formData));
+  await dbMarkUnread(parseId(formData));
   revalidatePath("/admin");
 }
 
 export async function deleteAction(formData: FormData) {
-  dbDelete(parseId(formData));
+  await dbDelete(parseId(formData));
   revalidatePath("/admin");
 }

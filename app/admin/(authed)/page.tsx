@@ -3,9 +3,8 @@ import { SubmissionRow } from "./submission-row";
 
 export const dynamic = "force-dynamic";
 
-export default function AdminInboxPage() {
-  const rows = listSubmissions();
-  const unread = unreadCount();
+export default async function AdminInboxPage() {
+  const [rows, unread] = await Promise.all([listSubmissions(), unreadCount()]);
 
   return (
     <div>

@@ -229,9 +229,11 @@ export function Contact() {
             <SocialLink href={site.socials.linkedin} label="LinkedIn">
               <Linkedin className="h-4 w-4" />
             </SocialLink>
-            <SocialLink href={site.socials.twitter} label="X / Twitter">
-              <Twitter className="h-4 w-4" />
-            </SocialLink>
+            {site.socials.twitter && (
+              <SocialLink href={site.socials.twitter} label="X / Twitter">
+                <Twitter className="h-4 w-4" />
+              </SocialLink>
+            )}
           </div>
         </FadeIn>
       </div>

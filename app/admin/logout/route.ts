@@ -1,0 +1,17 @@
+import { NextResponse } from "next/server";
+import { ADMIN_COOKIE } from "@/lib/auth";
+
+export const runtime = "nodejs";
+
+export async function POST(req: Request) {
+  const url = new URL("/admin/login", req.url);
+  const res = NextResponse.redirect(url, { status: 303 });
+  res.cookies.set(ADMIN_COOKIE, "", {
+    httpOnly: true,
+    sameSite: "lax",
+    secure: process.env.NODE_ENV === "production",
+    path: "/",
+    maxAge: 0,
+  });
+  return res;
+}

@@ -22,7 +22,7 @@ export default function Icon() {
           borderRadius: 7,
         }}
       >
-        Y
+        M
       </div>
     ),
     { ...size },

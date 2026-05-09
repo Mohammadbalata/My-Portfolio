@@ -29,3 +29,9 @@ export const skills: SkillCategory[] = [
     items: ["Vercel", "Docker", "GitHub Actions", "Cloudflare", "Sentry"],
   },
 ];
+
+
+/*
+
+
+*/

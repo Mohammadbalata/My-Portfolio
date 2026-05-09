@@ -1,15 +1,15 @@
 export const site = {
-  name: "Your Name",
-  role: "Full-stack engineer & product builder",
+  name: "Mohammed Balata",
+  role: "Software Engineer",
   shortBio:
-    "I help founders and teams ship fast, polished web products — from idea to production.",
-  location: "Remote · Worldwide",
-  email: "hello@yourname.dev",
-  url: "https://yourname.dev",
+    "Full-stack engineer with 4+ years building modern web applications in React, Next.js, TypeScript, Node.js, Laravel, and PostgreSQL. Available for freelance work.",
+  location: "Remote",
+  email: "balatam437@gmail.com",
+  url: "https://mohammedbalata.dev",
   socials: {
-    github: "https://github.com/yourname",
-    linkedin: "https://linkedin.com/in/yourname",
-    twitter: "https://x.com/yourname",
+    github: "https://github.com/Mohammadbalata",
+    linkedin: "https://www.linkedin.com/in/mohammadbalata",
+    twitter: "https://x.com/MohammedBalata2",
   },
   hero: {
     eyebrow: "AVAILABLE FOR FREELANCE WORK",
@@ -17,21 +17,20 @@ export const site = {
     headlineAccent: "production-grade",
     headlineTrail: "web apps for ambitious teams.",
     subheadline:
-      "Senior engineer specialising in Next.js, TypeScript, and design-driven product work. I turn rough ideas into shipped, revenue-ready software.",
+      "Full-stack engineer focused on shipping fast, accessible products end-to-end — from database schema to pixel-perfect UI. I help founders and teams turn rough ideas into revenue-ready software.",
   },
   about: {
     paragraphs: [
-      "I'm a full-stack engineer with a designer's eye, focused on building modern SaaS, marketing sites, and internal tools that don't just function — they feel premium.",
-      "Over the past several years I've shipped products with founders at YC startups, scale-ups, and indie teams. My work spans React, Next.js, TypeScript, Tailwind, Postgres, and the rest of the modern web stack.",
-      "I care about fast load times, accessible UI, clean code, and shipping. If you're building something ambitious, I'd love to help you ship it.",
+      "I'm a full-stack engineer with 4+ years of experience building modern web applications. My day-to-day stack is React, Next.js, TypeScript, Node.js, Laravel, and PostgreSQL — but I'm comfortable picking up whatever the project needs.",
+      "I've shipped platforms ranging from multi-tenant SaaS to humanitarian-aid systems handling sensitive data at scale. I care about clean code, fast load times, and software that actually solves the problem in front of it.",
+      "Currently available for freelance and contract work. If you're building something ambitious, I'd love to help you ship it.",
     ],
     stats: [
-      { value: "40+", label: "Projects shipped" },
-      { value: "6+", label: "Years building" },
-      { value: "20+", label: "Happy clients" },
+      { value: "4+", label: "Years building" },
+      { value: "15+", label: "Projects shipped" },
+      { value: "100%", label: "Remote-friendly" },
     ],
   },
 } as const;
 
 export type SiteConfig = typeof site;
-// 

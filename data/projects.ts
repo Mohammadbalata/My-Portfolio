@@ -11,45 +11,55 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    slug: "atlas-analytics",
-    name: "Atlas Analytics",
+    slug: "gaza-damage-assessment",
+    name: "Gaza Damage Assessment System",
     description:
-      "A privacy-first analytics SaaS with real-time dashboards, cohort analysis, and a slick onboarding flow.",
-    image: "https://placehold.co/1280x720/0f172a/e2e8f0/png?text=Atlas+Analytics",
-    imageAlt: "Atlas Analytics product dashboard preview",
-    tech: ["Next.js", "TypeScript", "Postgres", "ClickHouse", "Tailwind"],
-    liveUrl: "https://example.com",
-    sourceUrl: "https://github.com/yourname",
+      "A web platform for documenting damaged buildings in Gaza — helps residents file claims and gives NGOs structured data to coordinate aid response.",
+    image: "/projects/gaza-damage-assessment.png",
+    imageAlt:
+      "Gaza Damage Assessment dashboard showing building reports and claims",
+    tech: ["PHP", "Laravel", "MySQL", "REST APIs", "AWS", "Linux"],
+    liveUrl: "https://gaza-damage-assessment.org",
+    sourceUrl: "https://github.com/Mohammadbalata/gaza-damage-assessment"
   },
   {
-    slug: "northwind-billing",
-    name: "Northwind Billing",
+    slug: "multi-restaurant-ordering",
+    name: "Multi-Restaurant Food Ordering App",
     description:
-      "Subscription billing portal for a B2B SaaS — Stripe integration, invoices, dunning, and usage metering.",
-    image: "https://placehold.co/1280x720/1e1b4b/c7d2fe/png?text=Northwind+Billing",
-    imageAlt: "Northwind Billing portal preview",
-    tech: ["Next.js", "Stripe", "tRPC", "Prisma", "shadcn/ui"],
-    liveUrl: "https://example.com",
-  },
+      "Multi-tenant food ordering platform — local restaurants manage menus, orders, payments, and delivery tracking from a unified dashboard.",
+    image: "/projects/multi-restaurant-ordering.png",
+    imageAlt:
+      "Multi-restaurant food ordering dashboard with live orders and menu management",
+    tech: [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "PostgreSQL",
+      "Stripe",
+      "Google Maps",
+    ],
+    liveUrl: "https://multi-restaurant-ordering.com",
+    sourceUrl: "https://github.com/Mohammadbalata/multi-restaurant-ordering"
+  }, 
   {
-    slug: "lume-marketing",
-    name: "Lume Marketing Site",
+    slug: "gaza-orphan-sponsorship",
+    name: "Gaza Orphan Sponsorship Program",
     description:
-      "Marketing site for a Series A startup — animated hero, MDX docs, sub-1s loads, perfect Lighthouse scores.",
-    image: "https://placehold.co/1280x720/172554/bfdbfe/png?text=Lume+Site",
-    imageAlt: "Lume marketing site preview",
-    tech: ["Next.js", "Framer Motion", "MDX", "Tailwind"],
-    liveUrl: "https://example.com",
-    sourceUrl: "https://github.com/yourname",
-  },
-  {
-    slug: "harbor-ops",
-    name: "Harbor Ops",
-    description:
-      "Internal ops console for a logistics company — live tracking, role-based access, and a custom data grid.",
-    image: "https://placehold.co/1280x720/052e16/bbf7d0/png?text=Harbor+Ops",
-    imageAlt: "Harbor Ops internal console preview",
-    tech: ["Next.js", "Supabase", "TanStack Table", "Mapbox"],
-    sourceUrl: "https://github.com/yourname",
+      "A platform for connecting sponsors with orphaned children in Gaza — facilitates communication, tracking of support, and impact reporting.",
+    image: "/projects/gaza-orphan-sponsorship.png",
+    imageAlt:
+      "Gaza Orphan Sponsorship dashboard showing sponsor-child connections and impact metrics",
+    tech: [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "PostgreSQL",
+      "Stripe",
+      "Google Maps",
+    ],
+    liveUrl: "https://gaza-orphan-sponsorship.com",
+    sourceUrl: "https://github.com/Mohammadbalata/gaza-orphan-sponsorship"
   },
 ];
